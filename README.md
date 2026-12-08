@@ -103,6 +103,5 @@ Sales totals and slicer connections should be verified across all charts to ensu
 This dashboard demonstrates how Microsoft Excel can be used as a powerful data analytics and business intelligence tool to convert raw sales data into actionable business insights and support data-driven decision-making.
 
 ## Author
-
 Chava Abhilasha
 
